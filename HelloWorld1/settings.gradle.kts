@@ -22,4 +22,4 @@ plugins {
 include(":app")
 include(":utils")
 
-rootProject.name = "helloworld"
+rootProject.name = "HelloWorld1"

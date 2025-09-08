@@ -13,6 +13,7 @@ fun main(args: Array<String>) {
     val weight: Float = 3.5f
     println("Кошеня №2 - $catName з вагою $weight кг")
 
+    // Новий кіт
     val kitty3Name: String = "Рудий \uD83D\uDC06"
     val kitty3Age: Int = 6
     val kitty3Weight: Double = 8.2
