@@ -50,3 +50,5 @@ Thumbs.db
 *.mov
 *.wmv
 
+helloworld/build.gradle.kts
+helloworld/gradle/wrapper/gradle-wrapper.properties
