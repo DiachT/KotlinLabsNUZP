@@ -1,9 +1,7 @@
-fun seed() : String = "Makarenko-Ant"
-
-fun labNumber () : Int = 1
-
-fun main (args: Array<String>) {
-    println("Лабороторна робота №${labNumber()} користувача ${seed()}")
+fun seed(): String = "Makarenko-Ant"
+fun labNumber(): Int = 1
+fun main() {
+    println("Лабораторна робота №${labNumber()} користувача ${seed()}")
 
     var kitty = "Васько"
     kitty += " \uD83D\uDC31"
@@ -14,8 +12,8 @@ fun main (args: Array<String>) {
     val weight: Float = 3.5f
     println("Кошеня №2 - $catName з вагою $weight кг")
 
-    val cat = "Рудий \uD83D\uDC06"
-    val age2 = 6
-    val weight2: Float = 8.2f
-    println("Кошеня №3 - $cat віком $age2 років та вагою $weight2 кг")
+    val catName2: String = "Мурзик \uD83D\uDC05"
+    val age2: Int = 10
+    val weight2: Float = 7.5f
+    println("Кошеня №2 - $catName2 віком $age2 з вагою $weight2 кг")
 }
